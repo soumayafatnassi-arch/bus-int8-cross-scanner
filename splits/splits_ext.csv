@@ -1,0 +1,1180 @@
+key,dataset,group,label,y,role,tpool,device
+BUSIWHU/00001,BUSIWHU,BUSIWHU/WHU_1,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00002,BUSIWHU,BUSIWHU/WHU_2,malignant,1,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00003,BUSIWHU,BUSIWHU/WHU_3,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00006,BUSIWHU,BUSIWHU/WHU_6,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00007,BUSIWHU,BUSIWHU/WHU_7,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00008,BUSIWHU,BUSIWHU/WHU_8,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00009,BUSIWHU,BUSIWHU/WHU_9,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00010,BUSIWHU,BUSIWHU/WHU_10,malignant,1,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00011,BUSIWHU,BUSIWHU/WHU_11,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00013,BUSIWHU,BUSIWHU/WHU_13,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00014,BUSIWHU,BUSIWHU/WHU_14,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00015,BUSIWHU,BUSIWHU/WHU_15,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00016,BUSIWHU,BUSIWHU/WHU_16,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00018,BUSIWHU,BUSIWHU/WHU_18,malignant,1,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00020,BUSIWHU,BUSIWHU/WHU_20,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00021,BUSIWHU,BUSIWHU/WHU_21,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00023,BUSIWHU,BUSIWHU/WHU_23,benign,0,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00024,BUSIWHU,BUSIWHU/WHU_24,benign,0,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00026,BUSIWHU,BUSIWHU/WHU_26,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00027,BUSIWHU,BUSIWHU/WHU_27,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00029,BUSIWHU,BUSIWHU/WHU_29,benign,0,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00030,BUSIWHU,BUSIWHU/WHU_30,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00031,BUSIWHU,BUSIWHU/WHU_31,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00033,BUSIWHU,BUSIWHU/WHU_33,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00034,BUSIWHU,BUSIWHU/WHU_34,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00035,BUSIWHU,BUSIWHU/WHU_35,benign,0,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00036,BUSIWHU,BUSIWHU/WHU_36,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00040,BUSIWHU,BUSIWHU/WHU_40,benign,0,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00043,BUSIWHU,BUSIWHU/WHU_43,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00044,BUSIWHU,BUSIWHU/WHU_44,malignant,1,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00046,BUSIWHU,BUSIWHU/WHU_46,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00047,BUSIWHU,BUSIWHU/WHU_47,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00050,BUSIWHU,BUSIWHU/WHU_50,benign,0,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00052,BUSIWHU,BUSIWHU/WHU_52,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00054,BUSIWHU,BUSIWHU/WHU_54,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00055,BUSIWHU,BUSIWHU/WHU_55,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00057,BUSIWHU,BUSIWHU/WHU_57,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00058,BUSIWHU,BUSIWHU/WHU_58,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00061,BUSIWHU,BUSIWHU/WHU_61,benign,0,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00062,BUSIWHU,BUSIWHU/WHU_62,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00063,BUSIWHU,BUSIWHU/WHU_63,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00064,BUSIWHU,BUSIWHU/WHU_64,benign,0,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00065,BUSIWHU,BUSIWHU/WHU_65,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00066,BUSIWHU,BUSIWHU/WHU_66,benign,0,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00068,BUSIWHU,BUSIWHU/WHU_68,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00071,BUSIWHU,BUSIWHU/WHU_71,benign,0,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00073,BUSIWHU,BUSIWHU/WHU_73,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00074,BUSIWHU,BUSIWHU/WHU_74,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00075,BUSIWHU,BUSIWHU/WHU_75,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00076,BUSIWHU,BUSIWHU/WHU_76,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00077,BUSIWHU,BUSIWHU/WHU_77,benign,0,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00078,BUSIWHU,BUSIWHU/WHU_78,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00079,BUSIWHU,BUSIWHU/WHU_79,malignant,1,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00081,BUSIWHU,BUSIWHU/WHU_81,benign,0,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00084,BUSIWHU,BUSIWHU/WHU_84,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00086,BUSIWHU,BUSIWHU/WHU_86,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00088,BUSIWHU,BUSIWHU/WHU_88,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00093,BUSIWHU,BUSIWHU/WHU_93,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00095,BUSIWHU,BUSIWHU/WHU_95,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00096,BUSIWHU,BUSIWHU/WHU_96,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00097,BUSIWHU,BUSIWHU/WHU_97,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00098,BUSIWHU,BUSIWHU/WHU_98,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00101,BUSIWHU,BUSIWHU/WHU_101,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00102,BUSIWHU,BUSIWHU/WHU_102,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00103,BUSIWHU,BUSIWHU/WHU_103,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00104,BUSIWHU,BUSIWHU/WHU_104,malignant,1,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00105,BUSIWHU,BUSIWHU/WHU_105,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00106,BUSIWHU,BUSIWHU/WHU_106,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00107,BUSIWHU,BUSIWHU/WHU_107,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00108,BUSIWHU,BUSIWHU/WHU_108,benign,0,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00110,BUSIWHU,BUSIWHU/WHU_110,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00113,BUSIWHU,BUSIWHU/WHU_113,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00114,BUSIWHU,BUSIWHU/WHU_114,malignant,1,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00115,BUSIWHU,BUSIWHU/WHU_115,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00116,BUSIWHU,BUSIWHU/WHU_116,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00117,BUSIWHU,BUSIWHU/WHU_117,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00118,BUSIWHU,BUSIWHU/WHU_118,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00119,BUSIWHU,BUSIWHU/WHU_119,benign,0,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00120,BUSIWHU,BUSIWHU/WHU_120,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00123,BUSIWHU,BUSIWHU/WHU_123,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00126,BUSIWHU,BUSIWHU/WHU_126,malignant,1,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00127,BUSIWHU,BUSIWHU/WHU_127,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00128,BUSIWHU,BUSIWHU/WHU_128,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00129,BUSIWHU,BUSIWHU/WHU_129,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00130,BUSIWHU,BUSIWHU/WHU_130,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00131,BUSIWHU,BUSIWHU/WHU_131,benign,0,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00132,BUSIWHU,BUSIWHU/WHU_132,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00133,BUSIWHU,BUSIWHU/WHU_133,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00134,BUSIWHU,BUSIWHU/WHU_134,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00135,BUSIWHU,BUSIWHU/WHU_135,benign,0,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00136,BUSIWHU,BUSIWHU/WHU_136,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00137,BUSIWHU,BUSIWHU/WHU_137,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00138,BUSIWHU,BUSIWHU/WHU_138,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00139,BUSIWHU,BUSIWHU/WHU_139,malignant,1,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00142,BUSIWHU,BUSIWHU/WHU_142,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00143,BUSIWHU,BUSIWHU/WHU_143,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00144,BUSIWHU,BUSIWHU/WHU_144,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00145,BUSIWHU,BUSIWHU/WHU_145,benign,0,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00146,BUSIWHU,BUSIWHU/WHU_146,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00147,BUSIWHU,BUSIWHU/WHU_147,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00148,BUSIWHU,BUSIWHU/WHU_148,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00149,BUSIWHU,BUSIWHU/WHU_149,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00150,BUSIWHU,BUSIWHU/WHU_150,malignant,1,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00151,BUSIWHU,BUSIWHU/WHU_151,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00152,BUSIWHU,BUSIWHU/WHU_152,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00157,BUSIWHU,BUSIWHU/WHU_157,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00160,BUSIWHU,BUSIWHU/WHU_160,benign,0,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00161,BUSIWHU,BUSIWHU/WHU_161,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00162,BUSIWHU,BUSIWHU/WHU_162,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00163,BUSIWHU,BUSIWHU/WHU_163,benign,0,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00164,BUSIWHU,BUSIWHU/WHU_164,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00166,BUSIWHU,BUSIWHU/WHU_166,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00167,BUSIWHU,BUSIWHU/WHU_167,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00168,BUSIWHU,BUSIWHU/WHU_168,malignant,1,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00170,BUSIWHU,BUSIWHU/WHU_170,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00172,BUSIWHU,BUSIWHU/WHU_172,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00174,BUSIWHU,BUSIWHU/WHU_174,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00175,BUSIWHU,BUSIWHU/WHU_175,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00176,BUSIWHU,BUSIWHU/WHU_176,malignant,1,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00177,BUSIWHU,BUSIWHU/WHU_177,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00178,BUSIWHU,BUSIWHU/WHU_178,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00179,BUSIWHU,BUSIWHU/WHU_179,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00180,BUSIWHU,BUSIWHU/WHU_180,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00181,BUSIWHU,BUSIWHU/WHU_181,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00182,BUSIWHU,BUSIWHU/WHU_182,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00184,BUSIWHU,BUSIWHU/WHU_184,benign,0,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00186,BUSIWHU,BUSIWHU/WHU_186,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00187,BUSIWHU,BUSIWHU/WHU_187,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00191,BUSIWHU,BUSIWHU/WHU_191,benign,0,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00193,BUSIWHU,BUSIWHU/WHU_193,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00194,BUSIWHU,BUSIWHU/WHU_194,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00195,BUSIWHU,BUSIWHU/WHU_195,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00196,BUSIWHU,BUSIWHU/WHU_196,malignant,1,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00197,BUSIWHU,BUSIWHU/WHU_197,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00198,BUSIWHU,BUSIWHU/WHU_198,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00199,BUSIWHU,BUSIWHU/WHU_199,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00200,BUSIWHU,BUSIWHU/WHU_200,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00201,BUSIWHU,BUSIWHU/WHU_201,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00202,BUSIWHU,BUSIWHU/WHU_202,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00203,BUSIWHU,BUSIWHU/WHU_203,benign,0,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00204,BUSIWHU,BUSIWHU/WHU_204,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00205,BUSIWHU,BUSIWHU/WHU_205,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00206,BUSIWHU,BUSIWHU/WHU_206,benign,0,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00207,BUSIWHU,BUSIWHU/WHU_207,benign,0,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00208,BUSIWHU,BUSIWHU/WHU_208,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00209,BUSIWHU,BUSIWHU/WHU_209,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00210,BUSIWHU,BUSIWHU/WHU_210,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00211,BUSIWHU,BUSIWHU/WHU_211,malignant,1,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00212,BUSIWHU,BUSIWHU/WHU_212,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00213,BUSIWHU,BUSIWHU/WHU_213,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00214,BUSIWHU,BUSIWHU/WHU_214,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00216,BUSIWHU,BUSIWHU/WHU_216,benign,0,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00217,BUSIWHU,BUSIWHU/WHU_217,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00223,BUSIWHU,BUSIWHU/WHU_223,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00224,BUSIWHU,BUSIWHU/WHU_224,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00225,BUSIWHU,BUSIWHU/WHU_225,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00227,BUSIWHU,BUSIWHU/WHU_227,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00228,BUSIWHU,BUSIWHU/WHU_228,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00230,BUSIWHU,BUSIWHU/WHU_230,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00232,BUSIWHU,BUSIWHU/WHU_232,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00237,BUSIWHU,BUSIWHU/WHU_237,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00238,BUSIWHU,BUSIWHU/WHU_238,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00241,BUSIWHU,BUSIWHU/WHU_241,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00242,BUSIWHU,BUSIWHU/WHU_242,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00243,BUSIWHU,BUSIWHU/WHU_243,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00244,BUSIWHU,BUSIWHU/WHU_244,benign,0,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00245,BUSIWHU,BUSIWHU/WHU_245,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00246,BUSIWHU,BUSIWHU/WHU_246,benign,0,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00247,BUSIWHU,BUSIWHU/WHU_247,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00248,BUSIWHU,BUSIWHU/WHU_248,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00249,BUSIWHU,BUSIWHU/WHU_249,benign,0,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00250,BUSIWHU,BUSIWHU/WHU_250,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00251,BUSIWHU,BUSIWHU/WHU_251,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00252,BUSIWHU,BUSIWHU/WHU_252,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00253,BUSIWHU,BUSIWHU/WHU_253,malignant,1,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00254,BUSIWHU,BUSIWHU/WHU_254,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00256,BUSIWHU,BUSIWHU/WHU_256,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00257,BUSIWHU,BUSIWHU/WHU_257,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00258,BUSIWHU,BUSIWHU/WHU_258,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00259,BUSIWHU,BUSIWHU/WHU_259,benign,0,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00260,BUSIWHU,BUSIWHU/WHU_260,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00261,BUSIWHU,BUSIWHU/WHU_261,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00262,BUSIWHU,BUSIWHU/WHU_262,benign,0,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00263,BUSIWHU,BUSIWHU/WHU_263,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00264,BUSIWHU,BUSIWHU/WHU_264,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00265,BUSIWHU,BUSIWHU/WHU_265,benign,0,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00266,BUSIWHU,BUSIWHU/WHU_266,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00267,BUSIWHU,BUSIWHU/WHU_267,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00268,BUSIWHU,BUSIWHU/WHU_268,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00269,BUSIWHU,BUSIWHU/WHU_269,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00270,BUSIWHU,BUSIWHU/WHU_270,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00271,BUSIWHU,BUSIWHU/WHU_271,benign,0,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00272,BUSIWHU,BUSIWHU/WHU_272,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00273,BUSIWHU,BUSIWHU/WHU_273,benign,0,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00274,BUSIWHU,BUSIWHU/WHU_274,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00277,BUSIWHU,BUSIWHU/WHU_277,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00281,BUSIWHU,BUSIWHU/WHU_281,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00282,BUSIWHU,BUSIWHU/WHU_282,benign,0,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00283,BUSIWHU,BUSIWHU/WHU_283,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00284,BUSIWHU,BUSIWHU/WHU_284,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00285,BUSIWHU,BUSIWHU/WHU_285,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00286,BUSIWHU,BUSIWHU/WHU_286,benign,0,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00287,BUSIWHU,BUSIWHU/WHU_287,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00288,BUSIWHU,BUSIWHU/WHU_288,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00289,BUSIWHU,BUSIWHU/WHU_289,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00291,BUSIWHU,BUSIWHU/WHU_291,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00292,BUSIWHU,BUSIWHU/WHU_292,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00294,BUSIWHU,BUSIWHU/WHU_294,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00295,BUSIWHU,BUSIWHU/WHU_295,benign,0,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00296,BUSIWHU,BUSIWHU/WHU_296,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00297,BUSIWHU,BUSIWHU/WHU_297,benign,0,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00299,BUSIWHU,BUSIWHU/WHU_299,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00300,BUSIWHU,BUSIWHU/WHU_300,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00301,BUSIWHU,BUSIWHU/WHU_301,benign,0,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00302,BUSIWHU,BUSIWHU/WHU_302,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00303,BUSIWHU,BUSIWHU/WHU_303,malignant,1,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00304,BUSIWHU,BUSIWHU/WHU_304,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00305,BUSIWHU,BUSIWHU/WHU_305,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00307,BUSIWHU,BUSIWHU/WHU_307,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00308,BUSIWHU,BUSIWHU/WHU_308,malignant,1,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00309,BUSIWHU,BUSIWHU/WHU_309,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00310,BUSIWHU,BUSIWHU/WHU_310,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00312,BUSIWHU,BUSIWHU/WHU_312,malignant,1,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00314,BUSIWHU,BUSIWHU/WHU_314,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00319,BUSIWHU,BUSIWHU/WHU_319,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00320,BUSIWHU,BUSIWHU/WHU_320,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00321,BUSIWHU,BUSIWHU/WHU_321,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00322,BUSIWHU,BUSIWHU/WHU_322,benign,0,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00323,BUSIWHU,BUSIWHU/WHU_323,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00324,BUSIWHU,BUSIWHU/WHU_324,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00326,BUSIWHU,BUSIWHU/WHU_326,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00327,BUSIWHU,BUSIWHU/WHU_327,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00329,BUSIWHU,BUSIWHU/WHU_329,benign,0,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00330,BUSIWHU,BUSIWHU/WHU_330,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00331,BUSIWHU,BUSIWHU/WHU_331,benign,0,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00332,BUSIWHU,BUSIWHU/WHU_332,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00333,BUSIWHU,BUSIWHU/WHU_333,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00334,BUSIWHU,BUSIWHU/WHU_334,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00335,BUSIWHU,BUSIWHU/WHU_335,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00337,BUSIWHU,BUSIWHU/WHU_337,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00338,BUSIWHU,BUSIWHU/WHU_338,benign,0,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00339,BUSIWHU,BUSIWHU/WHU_339,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00340,BUSIWHU,BUSIWHU/WHU_340,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00341,BUSIWHU,BUSIWHU/WHU_341,benign,0,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00342,BUSIWHU,BUSIWHU/WHU_342,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00343,BUSIWHU,BUSIWHU/WHU_343,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00345,BUSIWHU,BUSIWHU/WHU_345,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00346,BUSIWHU,BUSIWHU/WHU_346,benign,0,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00347,BUSIWHU,BUSIWHU/WHU_347,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00348,BUSIWHU,BUSIWHU/WHU_348,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00349,BUSIWHU,BUSIWHU/WHU_349,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00350,BUSIWHU,BUSIWHU/WHU_350,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00351,BUSIWHU,BUSIWHU/WHU_351,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00353,BUSIWHU,BUSIWHU/WHU_353,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00354,BUSIWHU,BUSIWHU/WHU_354,benign,0,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00355,BUSIWHU,BUSIWHU/WHU_355,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00356,BUSIWHU,BUSIWHU/WHU_356,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00360,BUSIWHU,BUSIWHU/WHU_360,malignant,1,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00362,BUSIWHU,BUSIWHU/WHU_362,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00363,BUSIWHU,BUSIWHU/WHU_363,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00364,BUSIWHU,BUSIWHU/WHU_364,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00365,BUSIWHU,BUSIWHU/WHU_365,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00366,BUSIWHU,BUSIWHU/WHU_366,malignant,1,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00367,BUSIWHU,BUSIWHU/WHU_367,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00368,BUSIWHU,BUSIWHU/WHU_368,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00369,BUSIWHU,BUSIWHU/WHU_369,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00370,BUSIWHU,BUSIWHU/WHU_370,benign,0,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00371,BUSIWHU,BUSIWHU/WHU_371,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00372,BUSIWHU,BUSIWHU/WHU_372,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00373,BUSIWHU,BUSIWHU/WHU_373,malignant,1,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00374,BUSIWHU,BUSIWHU/WHU_374,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00376,BUSIWHU,BUSIWHU/WHU_376,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00377,BUSIWHU,BUSIWHU/WHU_377,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00380,BUSIWHU,BUSIWHU/WHU_380,benign,0,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00383,BUSIWHU,BUSIWHU/WHU_383,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00384,BUSIWHU,BUSIWHU/WHU_384,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00386,BUSIWHU,BUSIWHU/WHU_386,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00389,BUSIWHU,BUSIWHU/WHU_389,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00391,BUSIWHU,BUSIWHU/WHU_391,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00392,BUSIWHU,BUSIWHU/WHU_392,malignant,1,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00393,BUSIWHU,BUSIWHU/WHU_393,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00395,BUSIWHU,BUSIWHU/WHU_395,malignant,1,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00396,BUSIWHU,BUSIWHU/WHU_396,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00397,BUSIWHU,BUSIWHU/WHU_397,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00398,BUSIWHU,BUSIWHU/WHU_398,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00400,BUSIWHU,BUSIWHU/WHU_400,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00401,BUSIWHU,BUSIWHU/WHU_401,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00402,BUSIWHU,BUSIWHU/WHU_402,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00403,BUSIWHU,BUSIWHU/WHU_403,benign,0,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00404,BUSIWHU,BUSIWHU/WHU_404,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00405,BUSIWHU,BUSIWHU/WHU_405,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00406,BUSIWHU,BUSIWHU/WHU_406,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00407,BUSIWHU,BUSIWHU/WHU_407,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00409,BUSIWHU,BUSIWHU/WHU_409,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00410,BUSIWHU,BUSIWHU/WHU_410,malignant,1,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00411,BUSIWHU,BUSIWHU/WHU_411,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00412,BUSIWHU,BUSIWHU/WHU_412,malignant,1,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00413,BUSIWHU,BUSIWHU/WHU_413,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00414,BUSIWHU,BUSIWHU/WHU_414,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00415,BUSIWHU,BUSIWHU/WHU_415,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00416,BUSIWHU,BUSIWHU/WHU_416,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00417,BUSIWHU,BUSIWHU/WHU_417,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00418,BUSIWHU,BUSIWHU/WHU_418,benign,0,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00419,BUSIWHU,BUSIWHU/WHU_419,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00420,BUSIWHU,BUSIWHU/WHU_420,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00421,BUSIWHU,BUSIWHU/WHU_421,benign,0,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00422,BUSIWHU,BUSIWHU/WHU_422,benign,0,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00423,BUSIWHU,BUSIWHU/WHU_423,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00425,BUSIWHU,BUSIWHU/WHU_425,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00426,BUSIWHU,BUSIWHU/WHU_426,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00427,BUSIWHU,BUSIWHU/WHU_427,benign,0,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00429,BUSIWHU,BUSIWHU/WHU_429,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00430,BUSIWHU,BUSIWHU/WHU_430,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00431,BUSIWHU,BUSIWHU/WHU_431,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00432,BUSIWHU,BUSIWHU/WHU_432,benign,0,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00434,BUSIWHU,BUSIWHU/WHU_434,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00435,BUSIWHU,BUSIWHU/WHU_435,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00436,BUSIWHU,BUSIWHU/WHU_436,malignant,1,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00437,BUSIWHU,BUSIWHU/WHU_437,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00438,BUSIWHU,BUSIWHU/WHU_438,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00439,BUSIWHU,BUSIWHU/WHU_439,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00440,BUSIWHU,BUSIWHU/WHU_440,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00441,BUSIWHU,BUSIWHU/WHU_441,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00442,BUSIWHU,BUSIWHU/WHU_442,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00443,BUSIWHU,BUSIWHU/WHU_443,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00444,BUSIWHU,BUSIWHU/WHU_444,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00445,BUSIWHU,BUSIWHU/WHU_445,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00446,BUSIWHU,BUSIWHU/WHU_446,benign,0,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00447,BUSIWHU,BUSIWHU/WHU_447,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00448,BUSIWHU,BUSIWHU/WHU_448,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00449,BUSIWHU,BUSIWHU/WHU_449,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00450,BUSIWHU,BUSIWHU/WHU_450,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00451,BUSIWHU,BUSIWHU/WHU_451,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00452,BUSIWHU,BUSIWHU/WHU_452,benign,0,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00453,BUSIWHU,BUSIWHU/WHU_453,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00454,BUSIWHU,BUSIWHU/WHU_454,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00455,BUSIWHU,BUSIWHU/WHU_455,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00456,BUSIWHU,BUSIWHU/WHU_456,benign,0,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00457,BUSIWHU,BUSIWHU/WHU_457,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00458,BUSIWHU,BUSIWHU/WHU_458,benign,0,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00459,BUSIWHU,BUSIWHU/WHU_459,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00460,BUSIWHU,BUSIWHU/WHU_460,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00461,BUSIWHU,BUSIWHU/WHU_461,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00462,BUSIWHU,BUSIWHU/WHU_462,benign,0,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00463,BUSIWHU,BUSIWHU/WHU_463,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00464,BUSIWHU,BUSIWHU/WHU_464,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00465,BUSIWHU,BUSIWHU/WHU_465,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00467,BUSIWHU,BUSIWHU/WHU_467,benign,0,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00468,BUSIWHU,BUSIWHU/WHU_468,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00469,BUSIWHU,BUSIWHU/WHU_469,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00470,BUSIWHU,BUSIWHU/WHU_470,benign,0,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00471,BUSIWHU,BUSIWHU/WHU_471,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00472,BUSIWHU,BUSIWHU/WHU_472,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00476,BUSIWHU,BUSIWHU/WHU_476,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00477,BUSIWHU,BUSIWHU/WHU_477,malignant,1,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00478,BUSIWHU,BUSIWHU/WHU_478,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00479,BUSIWHU,BUSIWHU/WHU_479,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00480,BUSIWHU,BUSIWHU/WHU_480,benign,0,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00481,BUSIWHU,BUSIWHU/WHU_481,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00482,BUSIWHU,BUSIWHU/WHU_482,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00483,BUSIWHU,BUSIWHU/WHU_483,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00484,BUSIWHU,BUSIWHU/WHU_484,benign,0,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00485,BUSIWHU,BUSIWHU/WHU_485,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00487,BUSIWHU,BUSIWHU/WHU_487,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00488,BUSIWHU,BUSIWHU/WHU_488,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00489,BUSIWHU,BUSIWHU/WHU_489,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00490,BUSIWHU,BUSIWHU/WHU_490,benign,0,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00491,BUSIWHU,BUSIWHU/WHU_491,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00492,BUSIWHU,BUSIWHU/WHU_492,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00493,BUSIWHU,BUSIWHU/WHU_493,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00496,BUSIWHU,BUSIWHU/WHU_496,benign,0,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00497,BUSIWHU,BUSIWHU/WHU_497,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00499,BUSIWHU,BUSIWHU/WHU_499,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00500,BUSIWHU,BUSIWHU/WHU_500,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00501,BUSIWHU,BUSIWHU/WHU_501,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00502,BUSIWHU,BUSIWHU/WHU_502,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00505,BUSIWHU,BUSIWHU/WHU_505,benign,0,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00506,BUSIWHU,BUSIWHU/WHU_506,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00507,BUSIWHU,BUSIWHU/WHU_507,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00508,BUSIWHU,BUSIWHU/WHU_508,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00509,BUSIWHU,BUSIWHU/WHU_509,benign,0,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00510,BUSIWHU,BUSIWHU/WHU_510,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00511,BUSIWHU,BUSIWHU/WHU_511,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00512,BUSIWHU,BUSIWHU/WHU_512,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00513,BUSIWHU,BUSIWHU/WHU_513,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00514,BUSIWHU,BUSIWHU/WHU_514,benign,0,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00515,BUSIWHU,BUSIWHU/WHU_515,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00516,BUSIWHU,BUSIWHU/WHU_516,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00517,BUSIWHU,BUSIWHU/WHU_517,benign,0,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00518,BUSIWHU,BUSIWHU/WHU_518,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00519,BUSIWHU,BUSIWHU/WHU_519,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00520,BUSIWHU,BUSIWHU/WHU_520,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00521,BUSIWHU,BUSIWHU/WHU_521,malignant,1,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00524,BUSIWHU,BUSIWHU/WHU_524,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00525,BUSIWHU,BUSIWHU/WHU_525,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00526,BUSIWHU,BUSIWHU/WHU_526,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00527,BUSIWHU,BUSIWHU/WHU_527,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00528,BUSIWHU,BUSIWHU/WHU_528,benign,0,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00529,BUSIWHU,BUSIWHU/WHU_529,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00530,BUSIWHU,BUSIWHU/WHU_530,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00531,BUSIWHU,BUSIWHU/WHU_531,benign,0,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00533,BUSIWHU,BUSIWHU/WHU_533,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00534,BUSIWHU,BUSIWHU/WHU_534,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00536,BUSIWHU,BUSIWHU/WHU_536,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00537,BUSIWHU,BUSIWHU/WHU_537,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00538,BUSIWHU,BUSIWHU/WHU_538,malignant,1,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00539,BUSIWHU,BUSIWHU/WHU_539,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00544,BUSIWHU,BUSIWHU/WHU_544,benign,0,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00545,BUSIWHU,BUSIWHU/WHU_545,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00546,BUSIWHU,BUSIWHU/WHU_546,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00547,BUSIWHU,BUSIWHU/WHU_547,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00548,BUSIWHU,BUSIWHU/WHU_548,benign,0,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00549,BUSIWHU,BUSIWHU/WHU_549,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00550,BUSIWHU,BUSIWHU/WHU_550,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00551,BUSIWHU,BUSIWHU/WHU_551,benign,0,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00553,BUSIWHU,BUSIWHU/WHU_553,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00554,BUSIWHU,BUSIWHU/WHU_554,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00555,BUSIWHU,BUSIWHU/WHU_555,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00556,BUSIWHU,BUSIWHU/WHU_556,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00557,BUSIWHU,BUSIWHU/WHU_557,benign,0,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00561,BUSIWHU,BUSIWHU/WHU_561,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00562,BUSIWHU,BUSIWHU/WHU_562,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00563,BUSIWHU,BUSIWHU/WHU_563,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00564,BUSIWHU,BUSIWHU/WHU_564,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00565,BUSIWHU,BUSIWHU/WHU_565,benign,0,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00567,BUSIWHU,BUSIWHU/WHU_567,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00568,BUSIWHU,BUSIWHU/WHU_568,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00570,BUSIWHU,BUSIWHU/WHU_570,benign,0,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00571,BUSIWHU,BUSIWHU/WHU_571,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00572,BUSIWHU,BUSIWHU/WHU_572,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00574,BUSIWHU,BUSIWHU/WHU_574,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00575,BUSIWHU,BUSIWHU/WHU_575,malignant,1,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00576,BUSIWHU,BUSIWHU/WHU_576,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00577,BUSIWHU,BUSIWHU/WHU_577,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00578,BUSIWHU,BUSIWHU/WHU_578,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00579,BUSIWHU,BUSIWHU/WHU_579,benign,0,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00580,BUSIWHU,BUSIWHU/WHU_580,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00581,BUSIWHU,BUSIWHU/WHU_581,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00583,BUSIWHU,BUSIWHU/WHU_583,benign,0,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00584,BUSIWHU,BUSIWHU/WHU_584,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00585,BUSIWHU,BUSIWHU/WHU_585,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00586,BUSIWHU,BUSIWHU/WHU_586,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00587,BUSIWHU,BUSIWHU/WHU_587,benign,0,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00590,BUSIWHU,BUSIWHU/WHU_590,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00591,BUSIWHU,BUSIWHU/WHU_591,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00592,BUSIWHU,BUSIWHU/WHU_592,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00593,BUSIWHU,BUSIWHU/WHU_593,malignant,1,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00595,BUSIWHU,BUSIWHU/WHU_595,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00596,BUSIWHU,BUSIWHU/WHU_596,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00597,BUSIWHU,BUSIWHU/WHU_597,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00598,BUSIWHU,BUSIWHU/WHU_598,malignant,1,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00600,BUSIWHU,BUSIWHU/WHU_600,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00601,BUSIWHU,BUSIWHU/WHU_601,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00602,BUSIWHU,BUSIWHU/WHU_602,benign,0,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00603,BUSIWHU,BUSIWHU/WHU_603,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00604,BUSIWHU,BUSIWHU/WHU_604,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00605,BUSIWHU,BUSIWHU/WHU_605,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00606,BUSIWHU,BUSIWHU/WHU_606,benign,0,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00607,BUSIWHU,BUSIWHU/WHU_607,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00608,BUSIWHU,BUSIWHU/WHU_608,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00609,BUSIWHU,BUSIWHU/WHU_609,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00610,BUSIWHU,BUSIWHU/WHU_610,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00611,BUSIWHU,BUSIWHU/WHU_611,malignant,1,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00612,BUSIWHU,BUSIWHU/WHU_612,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00613,BUSIWHU,BUSIWHU/WHU_613,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00615,BUSIWHU,BUSIWHU/WHU_615,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00616,BUSIWHU,BUSIWHU/WHU_616,benign,0,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00617,BUSIWHU,BUSIWHU/WHU_617,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00618,BUSIWHU,BUSIWHU/WHU_618,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00620,BUSIWHU,BUSIWHU/WHU_620,benign,0,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00621,BUSIWHU,BUSIWHU/WHU_621,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00622,BUSIWHU,BUSIWHU/WHU_622,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00623,BUSIWHU,BUSIWHU/WHU_623,benign,0,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00624,BUSIWHU,BUSIWHU/WHU_624,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00625,BUSIWHU,BUSIWHU/WHU_625,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00626,BUSIWHU,BUSIWHU/WHU_626,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00628,BUSIWHU,BUSIWHU/WHU_628,benign,0,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00629,BUSIWHU,BUSIWHU/WHU_629,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00631,BUSIWHU,BUSIWHU/WHU_631,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00632,BUSIWHU,BUSIWHU/WHU_632,benign,0,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00633,BUSIWHU,BUSIWHU/WHU_633,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00634,BUSIWHU,BUSIWHU/WHU_634,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00635,BUSIWHU,BUSIWHU/WHU_635,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00636,BUSIWHU,BUSIWHU/WHU_636,benign,0,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00637,BUSIWHU,BUSIWHU/WHU_637,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00638,BUSIWHU,BUSIWHU/WHU_638,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00639,BUSIWHU,BUSIWHU/WHU_639,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00640,BUSIWHU,BUSIWHU/WHU_640,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00642,BUSIWHU,BUSIWHU/WHU_642,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00643,BUSIWHU,BUSIWHU/WHU_643,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00644,BUSIWHU,BUSIWHU/WHU_644,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00645,BUSIWHU,BUSIWHU/WHU_645,benign,0,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00647,BUSIWHU,BUSIWHU/WHU_647,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00648,BUSIWHU,BUSIWHU/WHU_648,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00649,BUSIWHU,BUSIWHU/WHU_649,benign,0,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00650,BUSIWHU,BUSIWHU/WHU_650,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00651,BUSIWHU,BUSIWHU/WHU_651,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00652,BUSIWHU,BUSIWHU/WHU_652,benign,0,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00653,BUSIWHU,BUSIWHU/WHU_653,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00654,BUSIWHU,BUSIWHU/WHU_654,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00655,BUSIWHU,BUSIWHU/WHU_655,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00656,BUSIWHU,BUSIWHU/WHU_656,benign,0,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00657,BUSIWHU,BUSIWHU/WHU_657,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00658,BUSIWHU,BUSIWHU/WHU_658,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00659,BUSIWHU,BUSIWHU/WHU_659,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00660,BUSIWHU,BUSIWHU/WHU_660,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00661,BUSIWHU,BUSIWHU/WHU_661,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00662,BUSIWHU,BUSIWHU/WHU_662,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00663,BUSIWHU,BUSIWHU/WHU_663,benign,0,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00664,BUSIWHU,BUSIWHU/WHU_664,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00665,BUSIWHU,BUSIWHU/WHU_665,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00666,BUSIWHU,BUSIWHU/WHU_666,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00667,BUSIWHU,BUSIWHU/WHU_667,benign,0,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00669,BUSIWHU,BUSIWHU/WHU_669,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00671,BUSIWHU,BUSIWHU/WHU_671,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00672,BUSIWHU,BUSIWHU/WHU_672,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00673,BUSIWHU,BUSIWHU/WHU_673,benign,0,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00674,BUSIWHU,BUSIWHU/WHU_674,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00675,BUSIWHU,BUSIWHU/WHU_675,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00676,BUSIWHU,BUSIWHU/WHU_676,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00677,BUSIWHU,BUSIWHU/WHU_677,malignant,1,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00678,BUSIWHU,BUSIWHU/WHU_678,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00680,BUSIWHU,BUSIWHU/WHU_680,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00682,BUSIWHU,BUSIWHU/WHU_682,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00683,BUSIWHU,BUSIWHU/WHU_683,benign,0,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00684,BUSIWHU,BUSIWHU/WHU_684,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00685,BUSIWHU,BUSIWHU/WHU_685,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00686,BUSIWHU,BUSIWHU/WHU_686,benign,0,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00688,BUSIWHU,BUSIWHU/WHU_688,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00689,BUSIWHU,BUSIWHU/WHU_689,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00690,BUSIWHU,BUSIWHU/WHU_690,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00691,BUSIWHU,BUSIWHU/WHU_691,malignant,1,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00692,BUSIWHU,BUSIWHU/WHU_692,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00693,BUSIWHU,BUSIWHU/WHU_693,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00694,BUSIWHU,BUSIWHU/WHU_694,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00695,BUSIWHU,BUSIWHU/WHU_695,malignant,1,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00696,BUSIWHU,BUSIWHU/WHU_696,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00698,BUSIWHU,BUSIWHU/WHU_698,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00700,BUSIWHU,BUSIWHU/WHU_700,malignant,1,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00701,BUSIWHU,BUSIWHU/WHU_701,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00702,BUSIWHU,BUSIWHU/WHU_702,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00703,BUSIWHU,BUSIWHU/WHU_703,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00704,BUSIWHU,BUSIWHU/WHU_704,malignant,1,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00705,BUSIWHU,BUSIWHU/WHU_705,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00706,BUSIWHU,BUSIWHU/WHU_706,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00707,BUSIWHU,BUSIWHU/WHU_707,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00708,BUSIWHU,BUSIWHU/WHU_708,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00713,BUSIWHU,BUSIWHU/WHU_713,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00714,BUSIWHU,BUSIWHU/WHU_714,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00715,BUSIWHU,BUSIWHU/WHU_715,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00716,BUSIWHU,BUSIWHU/WHU_716,malignant,1,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00717,BUSIWHU,BUSIWHU/WHU_717,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00718,BUSIWHU,BUSIWHU/WHU_718,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00719,BUSIWHU,BUSIWHU/WHU_719,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00720,BUSIWHU,BUSIWHU/WHU_720,benign,0,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00721,BUSIWHU,BUSIWHU/WHU_721,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00722,BUSIWHU,BUSIWHU/WHU_722,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00723,BUSIWHU,BUSIWHU/WHU_723,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00724,BUSIWHU,BUSIWHU/WHU_724,malignant,1,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00725,BUSIWHU,BUSIWHU/WHU_725,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00726,BUSIWHU,BUSIWHU/WHU_726,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00727,BUSIWHU,BUSIWHU/WHU_727,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00728,BUSIWHU,BUSIWHU/WHU_728,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00729,BUSIWHU,BUSIWHU/WHU_729,benign,0,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00730,BUSIWHU,BUSIWHU/WHU_730,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00731,BUSIWHU,BUSIWHU/WHU_731,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00732,BUSIWHU,BUSIWHU/WHU_732,malignant,1,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00734,BUSIWHU,BUSIWHU/WHU_734,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00735,BUSIWHU,BUSIWHU/WHU_735,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00736,BUSIWHU,BUSIWHU/WHU_736,benign,0,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00737,BUSIWHU,BUSIWHU/WHU_737,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00739,BUSIWHU,BUSIWHU/WHU_739,malignant,1,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00740,BUSIWHU,BUSIWHU/WHU_740,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00741,BUSIWHU,BUSIWHU/WHU_741,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00742,BUSIWHU,BUSIWHU/WHU_742,benign,0,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00744,BUSIWHU,BUSIWHU/WHU_744,malignant,1,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00745,BUSIWHU,BUSIWHU/WHU_745,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00746,BUSIWHU,BUSIWHU/WHU_746,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00747,BUSIWHU,BUSIWHU/WHU_747,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00748,BUSIWHU,BUSIWHU/WHU_748,benign,0,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00750,BUSIWHU,BUSIWHU/WHU_750,benign,0,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00751,BUSIWHU,BUSIWHU/WHU_751,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00752,BUSIWHU,BUSIWHU/WHU_752,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00753,BUSIWHU,BUSIWHU/WHU_753,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00754,BUSIWHU,BUSIWHU/WHU_754,benign,0,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00755,BUSIWHU,BUSIWHU/WHU_755,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00756,BUSIWHU,BUSIWHU/WHU_756,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00757,BUSIWHU,BUSIWHU/WHU_757,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00759,BUSIWHU,BUSIWHU/WHU_759,benign,0,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00760,BUSIWHU,BUSIWHU/WHU_760,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00762,BUSIWHU,BUSIWHU/WHU_762,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00763,BUSIWHU,BUSIWHU/WHU_763,benign,0,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00764,BUSIWHU,BUSIWHU/WHU_764,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00765,BUSIWHU,BUSIWHU/WHU_765,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00766,BUSIWHU,BUSIWHU/WHU_766,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00767,BUSIWHU,BUSIWHU/WHU_767,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00769,BUSIWHU,BUSIWHU/WHU_769,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00770,BUSIWHU,BUSIWHU/WHU_770,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00771,BUSIWHU,BUSIWHU/WHU_771,benign,0,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00772,BUSIWHU,BUSIWHU/WHU_772,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00773,BUSIWHU,BUSIWHU/WHU_773,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00774,BUSIWHU,BUSIWHU/WHU_774,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00775,BUSIWHU,BUSIWHU/WHU_775,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00777,BUSIWHU,BUSIWHU/WHU_777,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00778,BUSIWHU,BUSIWHU/WHU_778,malignant,1,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00779,BUSIWHU,BUSIWHU/WHU_779,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00780,BUSIWHU,BUSIWHU/WHU_780,malignant,1,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00782,BUSIWHU,BUSIWHU/WHU_782,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00783,BUSIWHU,BUSIWHU/WHU_783,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00784,BUSIWHU,BUSIWHU/WHU_784,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00785,BUSIWHU,BUSIWHU/WHU_785,malignant,1,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00787,BUSIWHU,BUSIWHU/WHU_787,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00788,BUSIWHU,BUSIWHU/WHU_788,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00789,BUSIWHU,BUSIWHU/WHU_789,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00790,BUSIWHU,BUSIWHU/WHU_790,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00791,BUSIWHU,BUSIWHU/WHU_791,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00792,BUSIWHU,BUSIWHU/WHU_792,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00793,BUSIWHU,BUSIWHU/WHU_793,benign,0,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00794,BUSIWHU,BUSIWHU/WHU_794,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00795,BUSIWHU,BUSIWHU/WHU_795,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00796,BUSIWHU,BUSIWHU/WHU_796,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00797,BUSIWHU,BUSIWHU/WHU_797,malignant,1,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00799,BUSIWHU,BUSIWHU/WHU_799,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00800,BUSIWHU,BUSIWHU/WHU_800,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00801,BUSIWHU,BUSIWHU/WHU_801,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00802,BUSIWHU,BUSIWHU/WHU_802,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00806,BUSIWHU,BUSIWHU/WHU_806,malignant,1,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00807,BUSIWHU,BUSIWHU/WHU_807,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00808,BUSIWHU,BUSIWHU/WHU_808,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00810,BUSIWHU,BUSIWHU/WHU_810,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00811,BUSIWHU,BUSIWHU/WHU_811,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00812,BUSIWHU,BUSIWHU/WHU_812,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00813,BUSIWHU,BUSIWHU/WHU_813,benign,0,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00814,BUSIWHU,BUSIWHU/WHU_814,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00815,BUSIWHU,BUSIWHU/WHU_815,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00816,BUSIWHU,BUSIWHU/WHU_816,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00817,BUSIWHU,BUSIWHU/WHU_817,benign,0,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00818,BUSIWHU,BUSIWHU/WHU_818,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00821,BUSIWHU,BUSIWHU/WHU_821,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00823,BUSIWHU,BUSIWHU/WHU_823,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00824,BUSIWHU,BUSIWHU/WHU_824,malignant,1,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00825,BUSIWHU,BUSIWHU/WHU_825,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00829,BUSIWHU,BUSIWHU/WHU_829,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00830,BUSIWHU,BUSIWHU/WHU_830,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00831,BUSIWHU,BUSIWHU/WHU_831,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00832,BUSIWHU,BUSIWHU/WHU_832,benign,0,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00833,BUSIWHU,BUSIWHU/WHU_833,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00834,BUSIWHU,BUSIWHU/WHU_834,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00835,BUSIWHU,BUSIWHU/WHU_835,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00836,BUSIWHU,BUSIWHU/WHU_836,benign,0,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00837,BUSIWHU,BUSIWHU/WHU_837,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00839,BUSIWHU,BUSIWHU/WHU_839,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00840,BUSIWHU,BUSIWHU/WHU_840,malignant,1,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00842,BUSIWHU,BUSIWHU/WHU_842,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00844,BUSIWHU,BUSIWHU/WHU_844,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00845,BUSIWHU,BUSIWHU/WHU_845,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00846,BUSIWHU,BUSIWHU/WHU_846,benign,0,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00847,BUSIWHU,BUSIWHU/WHU_847,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00848,BUSIWHU,BUSIWHU/WHU_848,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00849,BUSIWHU,BUSIWHU/WHU_849,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00850,BUSIWHU,BUSIWHU/WHU_850,malignant,1,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00851,BUSIWHU,BUSIWHU/WHU_851,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00852,BUSIWHU,BUSIWHU/WHU_852,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00853,BUSIWHU,BUSIWHU/WHU_853,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00854,BUSIWHU,BUSIWHU/WHU_854,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00855,BUSIWHU,BUSIWHU/WHU_855,benign,0,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00856,BUSIWHU,BUSIWHU/WHU_856,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00857,BUSIWHU,BUSIWHU/WHU_857,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00858,BUSIWHU,BUSIWHU/WHU_858,benign,0,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00860,BUSIWHU,BUSIWHU/WHU_860,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00862,BUSIWHU,BUSIWHU/WHU_862,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00863,BUSIWHU,BUSIWHU/WHU_863,benign,0,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00864,BUSIWHU,BUSIWHU/WHU_864,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00865,BUSIWHU,BUSIWHU/WHU_865,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00866,BUSIWHU,BUSIWHU/WHU_866,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00867,BUSIWHU,BUSIWHU/WHU_867,benign,0,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00868,BUSIWHU,BUSIWHU/WHU_868,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00869,BUSIWHU,BUSIWHU/WHU_869,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00870,BUSIWHU,BUSIWHU/WHU_870,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00871,BUSIWHU,BUSIWHU/WHU_871,benign,0,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00872,BUSIWHU,BUSIWHU/WHU_872,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00874,BUSIWHU,BUSIWHU/WHU_874,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00876,BUSIWHU,BUSIWHU/WHU_876,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00877,BUSIWHU,BUSIWHU/WHU_877,benign,0,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00878,BUSIWHU,BUSIWHU/WHU_878,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00879,BUSIWHU,BUSIWHU/WHU_879,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00880,BUSIWHU,BUSIWHU/WHU_880,malignant,1,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00881,BUSIWHU,BUSIWHU/WHU_881,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00883,BUSIWHU,BUSIWHU/WHU_883,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00884,BUSIWHU,BUSIWHU/WHU_884,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00885,BUSIWHU,BUSIWHU/WHU_885,malignant,1,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00886,BUSIWHU,BUSIWHU/WHU_886,malignant,1,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00887,BUSIWHU,BUSIWHU/WHU_887,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00888,BUSIWHU,BUSIWHU/WHU_888,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00889,BUSIWHU,BUSIWHU/WHU_889,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00890,BUSIWHU,BUSIWHU/WHU_890,malignant,1,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00891,BUSIWHU,BUSIWHU/WHU_891,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00892,BUSIWHU,BUSIWHU/WHU_892,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00893,BUSIWHU,BUSIWHU/WHU_893,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00894,BUSIWHU,BUSIWHU/WHU_894,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00895,BUSIWHU,BUSIWHU/WHU_895,benign,0,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00896,BUSIWHU,BUSIWHU/WHU_896,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00897,BUSIWHU,BUSIWHU/WHU_897,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00898,BUSIWHU,BUSIWHU/WHU_898,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00899,BUSIWHU,BUSIWHU/WHU_899,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00900,BUSIWHU,BUSIWHU/WHU_900,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00901,BUSIWHU,BUSIWHU/WHU_901,benign,0,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00902,BUSIWHU,BUSIWHU/WHU_902,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00903,BUSIWHU,BUSIWHU/WHU_903,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00904,BUSIWHU,BUSIWHU/WHU_904,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00905,BUSIWHU,BUSIWHU/WHU_905,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00906,BUSIWHU,BUSIWHU/WHU_906,benign,0,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00907,BUSIWHU,BUSIWHU/WHU_907,benign,0,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00908,BUSIWHU,BUSIWHU/WHU_908,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00909,BUSIWHU,BUSIWHU/WHU_909,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00910,BUSIWHU,BUSIWHU/WHU_910,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00911,BUSIWHU,BUSIWHU/WHU_911,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00912,BUSIWHU,BUSIWHU/WHU_912,benign,0,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00913,BUSIWHU,BUSIWHU/WHU_913,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00914,BUSIWHU,BUSIWHU/WHU_914,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00915,BUSIWHU,BUSIWHU/WHU_915,benign,0,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00916,BUSIWHU,BUSIWHU/WHU_916,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00917,BUSIWHU,BUSIWHU/WHU_917,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00918,BUSIWHU,BUSIWHU/WHU_918,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00919,BUSIWHU,BUSIWHU/WHU_919,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00920,BUSIWHU,BUSIWHU/WHU_920,malignant,1,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00923,BUSIWHU,BUSIWHU/WHU_923,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00924,BUSIWHU,BUSIWHU/WHU_924,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00925,BUSIWHU,BUSIWHU/WHU_925,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00926,BUSIWHU,BUSIWHU/WHU_926,malignant,1,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00927,BUSIWHU,BUSIWHU/WHU_927,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00928,BUSIWHU,BUSIWHU/WHU_928,benign,0,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00929,BUSIWHU,BUSIWHU/WHU_929,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00930,BUSIWHU,BUSIWHU/WHU_930,malignant,1,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00931,BUSIWHU,BUSIWHU/WHU_931,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00933,BUSIWHU,BUSIWHU/WHU_933,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00934,BUSIWHU,BUSIWHU/WHU_934,benign,0,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00936,BUSIWHU,BUSIWHU/WHU_936,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00937,BUSIWHU,BUSIWHU/WHU_937,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00938,BUSIWHU,BUSIWHU/WHU_938,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00940,BUSIWHU,BUSIWHU/WHU_940,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00941,BUSIWHU,BUSIWHU/WHU_941,benign,0,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00942,BUSIWHU,BUSIWHU/WHU_942,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00943,BUSIWHU,BUSIWHU/WHU_943,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00944,BUSIWHU,BUSIWHU/WHU_944,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00945,BUSIWHU,BUSIWHU/WHU_945,malignant,1,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00946,BUSIWHU,BUSIWHU/WHU_946,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00947,BUSIWHU,BUSIWHU/WHU_947,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00948,BUSIWHU,BUSIWHU/WHU_948,benign,0,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00949,BUSIWHU,BUSIWHU/WHU_949,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00950,BUSIWHU,BUSIWHU/WHU_950,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00951,BUSIWHU,BUSIWHU/WHU_951,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00952,BUSIWHU,BUSIWHU/WHU_952,benign,0,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00954,BUSIWHU,BUSIWHU/WHU_954,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00955,BUSIWHU,BUSIWHU/WHU_955,benign,0,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/00956,BUSIWHU,BUSIWHU/WHU_956,benign,0,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10001-2,BUSIWHU,BUSIWHU/WHU_10001,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10002-1,BUSIWHU,BUSIWHU/WHU_10002,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10006-2,BUSIWHU,BUSIWHU/WHU_10006,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10006-3,BUSIWHU,BUSIWHU/WHU_10006,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10006-5,BUSIWHU,BUSIWHU/WHU_10006,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10007-2,BUSIWHU,BUSIWHU/WHU_10007,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10007-6,BUSIWHU,BUSIWHU/WHU_10007,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10008-1,BUSIWHU,BUSIWHU/WHU_10008,malignant,1,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10009-1,BUSIWHU,BUSIWHU/WHU_10009,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10009-2,BUSIWHU,BUSIWHU/WHU_10009,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10009-7,BUSIWHU,BUSIWHU/WHU_10009,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10010-4,BUSIWHU,BUSIWHU/WHU_10010,malignant,1,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10010-5,BUSIWHU,BUSIWHU/WHU_10010,malignant,1,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10013-2,BUSIWHU,BUSIWHU/WHU_10013,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10013-8,BUSIWHU,BUSIWHU/WHU_10013,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10014-3,BUSIWHU,BUSIWHU/WHU_10014,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10014-4,BUSIWHU,BUSIWHU/WHU_10014,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10016-1,BUSIWHU,BUSIWHU/WHU_10016,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10016-3,BUSIWHU,BUSIWHU/WHU_10016,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10022-4,BUSIWHU,BUSIWHU/WHU_10022,malignant,1,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10023-6,BUSIWHU,BUSIWHU/WHU_10023,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10023-7,BUSIWHU,BUSIWHU/WHU_10023,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10023-8,BUSIWHU,BUSIWHU/WHU_10023,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10027-1,BUSIWHU,BUSIWHU/WHU_10027,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10028-6,BUSIWHU,BUSIWHU/WHU_10028,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10031-3,BUSIWHU,BUSIWHU/WHU_10031,malignant,1,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10032a-4,BUSIWHU,BUSIWHU/WHU_10032,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10033-2,BUSIWHU,BUSIWHU/WHU_10033,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10036-1,BUSIWHU,BUSIWHU/WHU_10036,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10038-3,BUSIWHU,BUSIWHU/WHU_10038,malignant,1,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10038-9,BUSIWHU,BUSIWHU/WHU_10038,malignant,1,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10041-1,BUSIWHU,BUSIWHU/WHU_10041,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10041-7,BUSIWHU,BUSIWHU/WHU_10041,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10043-4,BUSIWHU,BUSIWHU/WHU_10043,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10043-6,BUSIWHU,BUSIWHU/WHU_10043,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10046-1,BUSIWHU,BUSIWHU/WHU_10046,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10046-9,BUSIWHU,BUSIWHU/WHU_10046,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10048-1,BUSIWHU,BUSIWHU/WHU_10048,malignant,1,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10049-4,BUSIWHU,BUSIWHU/WHU_10049,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10052-4,BUSIWHU,BUSIWHU/WHU_10052,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10052-5,BUSIWHU,BUSIWHU/WHU_10052,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10053-2,BUSIWHU,BUSIWHU/WHU_10053,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10054-5,BUSIWHU,BUSIWHU/WHU_10054,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10054-8,BUSIWHU,BUSIWHU/WHU_10054,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10055-7,BUSIWHU,BUSIWHU/WHU_10055,malignant,1,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10057-7,BUSIWHU,BUSIWHU/WHU_10057,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10058-1,BUSIWHU,BUSIWHU/WHU_10058,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10062-1,BUSIWHU,BUSIWHU/WHU_10062,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10062-2,BUSIWHU,BUSIWHU/WHU_10062,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10062-3,BUSIWHU,BUSIWHU/WHU_10062,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10062-4,BUSIWHU,BUSIWHU/WHU_10062,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10062-5,BUSIWHU,BUSIWHU/WHU_10062,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10062-6,BUSIWHU,BUSIWHU/WHU_10062,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10062-7,BUSIWHU,BUSIWHU/WHU_10062,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10062-8,BUSIWHU,BUSIWHU/WHU_10062,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10062-9,BUSIWHU,BUSIWHU/WHU_10062,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10063-1,BUSIWHU,BUSIWHU/WHU_10063,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10063-4,BUSIWHU,BUSIWHU/WHU_10063,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10063-5,BUSIWHU,BUSIWHU/WHU_10063,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10063-6,BUSIWHU,BUSIWHU/WHU_10063,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10063-8,BUSIWHU,BUSIWHU/WHU_10063,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10064-2,BUSIWHU,BUSIWHU/WHU_10064,malignant,1,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10064-3,BUSIWHU,BUSIWHU/WHU_10064,malignant,1,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10064-5,BUSIWHU,BUSIWHU/WHU_10064,malignant,1,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10064-6,BUSIWHU,BUSIWHU/WHU_10064,malignant,1,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10064-7,BUSIWHU,BUSIWHU/WHU_10064,malignant,1,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10064-8,BUSIWHU,BUSIWHU/WHU_10064,malignant,1,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10065-2,BUSIWHU,BUSIWHU/WHU_10065,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10065-4,BUSIWHU,BUSIWHU/WHU_10065,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10065-5,BUSIWHU,BUSIWHU/WHU_10065,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10065-6,BUSIWHU,BUSIWHU/WHU_10065,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10065-7,BUSIWHU,BUSIWHU/WHU_10065,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10066-2,BUSIWHU,BUSIWHU/WHU_10066,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10066-3,BUSIWHU,BUSIWHU/WHU_10066,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10066-4,BUSIWHU,BUSIWHU/WHU_10066,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10066-7,BUSIWHU,BUSIWHU/WHU_10066,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10067-1,BUSIWHU,BUSIWHU/WHU_10067,malignant,1,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10067-2,BUSIWHU,BUSIWHU/WHU_10067,malignant,1,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10069-4,BUSIWHU,BUSIWHU/WHU_10069,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10070-1,BUSIWHU,BUSIWHU/WHU_10070,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10070-2,BUSIWHU,BUSIWHU/WHU_10070,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10070-3,BUSIWHU,BUSIWHU/WHU_10070,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10070-4,BUSIWHU,BUSIWHU/WHU_10070,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10070-5,BUSIWHU,BUSIWHU/WHU_10070,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10070-6,BUSIWHU,BUSIWHU/WHU_10070,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10070-7,BUSIWHU,BUSIWHU/WHU_10070,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10070-8,BUSIWHU,BUSIWHU/WHU_10070,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10071-1,BUSIWHU,BUSIWHU/WHU_10071,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10071-2,BUSIWHU,BUSIWHU/WHU_10071,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10071-3,BUSIWHU,BUSIWHU/WHU_10071,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10071-5,BUSIWHU,BUSIWHU/WHU_10071,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10071-6,BUSIWHU,BUSIWHU/WHU_10071,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10072-1,BUSIWHU,BUSIWHU/WHU_10072,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10072-2,BUSIWHU,BUSIWHU/WHU_10072,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10072-5,BUSIWHU,BUSIWHU/WHU_10072,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10072-6,BUSIWHU,BUSIWHU/WHU_10072,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10073-3,BUSIWHU,BUSIWHU/WHU_10073,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10074-1,BUSIWHU,BUSIWHU/WHU_10074,malignant,1,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10074-2,BUSIWHU,BUSIWHU/WHU_10074,malignant,1,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10074-3,BUSIWHU,BUSIWHU/WHU_10074,malignant,1,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10074-4,BUSIWHU,BUSIWHU/WHU_10074,malignant,1,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10074-5,BUSIWHU,BUSIWHU/WHU_10074,malignant,1,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10074-6,BUSIWHU,BUSIWHU/WHU_10074,malignant,1,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10074-7,BUSIWHU,BUSIWHU/WHU_10074,malignant,1,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10075-2,BUSIWHU,BUSIWHU/WHU_10075,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10075-3,BUSIWHU,BUSIWHU/WHU_10075,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10076-1,BUSIWHU,BUSIWHU/WHU_10076,malignant,1,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10076-2,BUSIWHU,BUSIWHU/WHU_10076,malignant,1,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10076-3,BUSIWHU,BUSIWHU/WHU_10076,malignant,1,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10076-4,BUSIWHU,BUSIWHU/WHU_10076,malignant,1,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10076-5,BUSIWHU,BUSIWHU/WHU_10076,malignant,1,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10077-5,BUSIWHU,BUSIWHU/WHU_10077,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10077-6,BUSIWHU,BUSIWHU/WHU_10077,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10078-3,BUSIWHU,BUSIWHU/WHU_10078,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10078-4,BUSIWHU,BUSIWHU/WHU_10078,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10078-5,BUSIWHU,BUSIWHU/WHU_10078,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10078-6,BUSIWHU,BUSIWHU/WHU_10078,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10079-1,BUSIWHU,BUSIWHU/WHU_10079,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10079-2,BUSIWHU,BUSIWHU/WHU_10079,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10079-3,BUSIWHU,BUSIWHU/WHU_10079,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10079-4,BUSIWHU,BUSIWHU/WHU_10079,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10079-5,BUSIWHU,BUSIWHU/WHU_10079,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10079-6,BUSIWHU,BUSIWHU/WHU_10079,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10080-1,BUSIWHU,BUSIWHU/WHU_10080,malignant,1,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10080-3,BUSIWHU,BUSIWHU/WHU_10080,malignant,1,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10080-4,BUSIWHU,BUSIWHU/WHU_10080,malignant,1,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10080-5,BUSIWHU,BUSIWHU/WHU_10080,malignant,1,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10080-6,BUSIWHU,BUSIWHU/WHU_10080,malignant,1,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10080-7,BUSIWHU,BUSIWHU/WHU_10080,malignant,1,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10080-8,BUSIWHU,BUSIWHU/WHU_10080,malignant,1,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10081-1,BUSIWHU,BUSIWHU/WHU_10081,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10081-2,BUSIWHU,BUSIWHU/WHU_10081,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10081-3,BUSIWHU,BUSIWHU/WHU_10081,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10081-4,BUSIWHU,BUSIWHU/WHU_10081,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10081-5,BUSIWHU,BUSIWHU/WHU_10081,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10081-6,BUSIWHU,BUSIWHU/WHU_10081,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10081-7,BUSIWHU,BUSIWHU/WHU_10081,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10082-7,BUSIWHU,BUSIWHU/WHU_10082,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10083-2,BUSIWHU,BUSIWHU/WHU_10083,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10083-3,BUSIWHU,BUSIWHU/WHU_10083,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10083-5,BUSIWHU,BUSIWHU/WHU_10083,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10083-6,BUSIWHU,BUSIWHU/WHU_10083,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10084-4,BUSIWHU,BUSIWHU/WHU_10084,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10084-5,BUSIWHU,BUSIWHU/WHU_10084,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10084-6,BUSIWHU,BUSIWHU/WHU_10084,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10084-7,BUSIWHU,BUSIWHU/WHU_10084,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10085-2,BUSIWHU,BUSIWHU/WHU_10085,malignant,1,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10086-2,BUSIWHU,BUSIWHU/WHU_10086,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10086-3,BUSIWHU,BUSIWHU/WHU_10086,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10086-5,BUSIWHU,BUSIWHU/WHU_10086,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10087-2,BUSIWHU,BUSIWHU/WHU_10087,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10087-3,BUSIWHU,BUSIWHU/WHU_10087,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10087-4,BUSIWHU,BUSIWHU/WHU_10087,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10087-5,BUSIWHU,BUSIWHU/WHU_10087,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10087-7,BUSIWHU,BUSIWHU/WHU_10087,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10088-1,BUSIWHU,BUSIWHU/WHU_10088,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10088-2,BUSIWHU,BUSIWHU/WHU_10088,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10088-3,BUSIWHU,BUSIWHU/WHU_10088,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10088-5,BUSIWHU,BUSIWHU/WHU_10088,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10089-1,BUSIWHU,BUSIWHU/WHU_10089,malignant,1,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10089-2,BUSIWHU,BUSIWHU/WHU_10089,malignant,1,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10090-1,BUSIWHU,BUSIWHU/WHU_10090,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10090-3,BUSIWHU,BUSIWHU/WHU_10090,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10090-4,BUSIWHU,BUSIWHU/WHU_10090,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10090-5,BUSIWHU,BUSIWHU/WHU_10090,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10090-6,BUSIWHU,BUSIWHU/WHU_10090,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10090-7,BUSIWHU,BUSIWHU/WHU_10090,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10090-8,BUSIWHU,BUSIWHU/WHU_10090,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10090-9,BUSIWHU,BUSIWHU/WHU_10090,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10091-1,BUSIWHU,BUSIWHU/WHU_10091,malignant,1,target_only,teval,not stated (Renmin Hospital of Wuhan University)
+BUSIWHU/10092-9,BUSIWHU,BUSIWHU/WHU_10092,malignant,1,target_only,tcal,not stated (Renmin Hospital of Wuhan University)
+BREAST/case001,BREAST,BREAST/BRE_case001,benign,0,target_only,tcal,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case002,BREAST,BREAST/BRE_case002,benign,0,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case003,BREAST,BREAST/BRE_case003,benign,0,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case004,BREAST,BREAST/BRE_case004,benign,0,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case005,BREAST,BREAST/BRE_case005,malignant,1,target_only,tcal,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case006,BREAST,BREAST/BRE_case006,benign,0,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case007,BREAST,BREAST/BRE_case007,malignant,1,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case008,BREAST,BREAST/BRE_case008,malignant,1,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case009,BREAST,BREAST/BRE_case009,benign,0,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case010,BREAST,BREAST/BRE_case010,malignant,1,target_only,tcal,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case011,BREAST,BREAST/BRE_case011,malignant,1,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case012,BREAST,BREAST/BRE_case012,malignant,1,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case013,BREAST,BREAST/BRE_case013,malignant,1,target_only,tcal,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case014,BREAST,BREAST/BRE_case014,benign,0,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case015,BREAST,BREAST/BRE_case015,benign,0,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case016,BREAST,BREAST/BRE_case016,benign,0,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case017,BREAST,BREAST/BRE_case017,benign,0,target_only,tcal,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case018,BREAST,BREAST/BRE_case018,benign,0,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case019,BREAST,BREAST/BRE_case019,benign,0,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case020,BREAST,BREAST/BRE_case020,benign,0,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case021,BREAST,BREAST/BRE_case021,benign,0,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case022,BREAST,BREAST/BRE_case022,benign,0,target_only,tcal,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case023,BREAST,BREAST/BRE_case023,benign,0,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case024,BREAST,BREAST/BRE_case024,benign,0,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case025,BREAST,BREAST/BRE_case025,benign,0,target_only,tcal,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case026,BREAST,BREAST/BRE_case026,malignant,1,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case027,BREAST,BREAST/BRE_case027,malignant,1,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case028,BREAST,BREAST/BRE_case028,benign,0,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case029,BREAST,BREAST/BRE_case029,benign,0,target_only,tcal,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case030,BREAST,BREAST/BRE_case030,benign,0,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case031,BREAST,BREAST/BRE_case031,benign,0,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case032,BREAST,BREAST/BRE_case032,malignant,1,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case033,BREAST,BREAST/BRE_case033,benign,0,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case034,BREAST,BREAST/BRE_case034,malignant,1,target_only,tcal,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case035,BREAST,BREAST/BRE_case035,malignant,1,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case036,BREAST,BREAST/BRE_case036,benign,0,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case037,BREAST,BREAST/BRE_case037,benign,0,target_only,tcal,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case038,BREAST,BREAST/BRE_case038,benign,0,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case039,BREAST,BREAST/BRE_case039,benign,0,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case040,BREAST,BREAST/BRE_case040,benign,0,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case041,BREAST,BREAST/BRE_case041,benign,0,target_only,tcal,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case042,BREAST,BREAST/BRE_case042,benign,0,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case043,BREAST,BREAST/BRE_case043,benign,0,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case044,BREAST,BREAST/BRE_case044,benign,0,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case046,BREAST,BREAST/BRE_case046,malignant,1,target_only,tcal,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case047,BREAST,BREAST/BRE_case047,benign,0,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case048,BREAST,BREAST/BRE_case048,benign,0,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case049,BREAST,BREAST/BRE_case049,benign,0,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case050,BREAST,BREAST/BRE_case050,malignant,1,target_only,tcal,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case051,BREAST,BREAST/BRE_case051,benign,0,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case052,BREAST,BREAST/BRE_case052,benign,0,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case053,BREAST,BREAST/BRE_case053,malignant,1,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case054,BREAST,BREAST/BRE_case054,benign,0,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case055,BREAST,BREAST/BRE_case055,malignant,1,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case056,BREAST,BREAST/BRE_case056,benign,0,target_only,tcal,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case057,BREAST,BREAST/BRE_case057,benign,0,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case058,BREAST,BREAST/BRE_case058,malignant,1,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case059,BREAST,BREAST/BRE_case059,benign,0,target_only,tcal,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case060,BREAST,BREAST/BRE_case060,malignant,1,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case062,BREAST,BREAST/BRE_case062,benign,0,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case063,BREAST,BREAST/BRE_case063,malignant,1,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case064,BREAST,BREAST/BRE_case064,benign,0,target_only,tcal,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case065,BREAST,BREAST/BRE_case065,benign,0,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case066,BREAST,BREAST/BRE_case066,malignant,1,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case067,BREAST,BREAST/BRE_case067,malignant,1,target_only,tcal,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case068,BREAST,BREAST/BRE_case068,benign,0,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case069,BREAST,BREAST/BRE_case069,benign,0,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case070,BREAST,BREAST/BRE_case070,benign,0,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case071,BREAST,BREAST/BRE_case071,benign,0,target_only,tcal,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case072,BREAST,BREAST/BRE_case072,malignant,1,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case073,BREAST,BREAST/BRE_case073,benign,0,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case074,BREAST,BREAST/BRE_case074,benign,0,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case075,BREAST,BREAST/BRE_case075,malignant,1,target_only,tcal,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case076,BREAST,BREAST/BRE_case076,malignant,1,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case077,BREAST,BREAST/BRE_case077,benign,0,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case078,BREAST,BREAST/BRE_case078,benign,0,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case079,BREAST,BREAST/BRE_case079,malignant,1,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case080,BREAST,BREAST/BRE_case080,benign,0,target_only,tcal,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case081,BREAST,BREAST/BRE_case081,benign,0,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case082,BREAST,BREAST/BRE_case082,malignant,1,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case083,BREAST,BREAST/BRE_case083,benign,0,target_only,tcal,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case084,BREAST,BREAST/BRE_case084,benign,0,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case085,BREAST,BREAST/BRE_case085,benign,0,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case086,BREAST,BREAST/BRE_case086,malignant,1,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case087,BREAST,BREAST/BRE_case087,malignant,1,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case088,BREAST,BREAST/BRE_case088,malignant,1,target_only,tcal,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case089,BREAST,BREAST/BRE_case089,malignant,1,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case090,BREAST,BREAST/BRE_case090,malignant,1,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case091,BREAST,BREAST/BRE_case091,benign,0,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case092,BREAST,BREAST/BRE_case092,benign,0,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case093,BREAST,BREAST/BRE_case093,benign,0,target_only,tcal,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case094,BREAST,BREAST/BRE_case094,malignant,1,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case095,BREAST,BREAST/BRE_case095,benign,0,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case096,BREAST,BREAST/BRE_case096,benign,0,target_only,tcal,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case097,BREAST,BREAST/BRE_case097,benign,0,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case098,BREAST,BREAST/BRE_case098,benign,0,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case099,BREAST,BREAST/BRE_case099,malignant,1,target_only,tcal,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case100,BREAST,BREAST/BRE_case100,benign,0,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case101,BREAST,BREAST/BRE_case101,malignant,1,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case102,BREAST,BREAST/BRE_case102,malignant,1,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case103,BREAST,BREAST/BRE_case103,malignant,1,target_only,tcal,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case104,BREAST,BREAST/BRE_case104,benign,0,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case105,BREAST,BREAST/BRE_case105,malignant,1,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case106,BREAST,BREAST/BRE_case106,malignant,1,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case107,BREAST,BREAST/BRE_case107,malignant,1,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case108,BREAST,BREAST/BRE_case108,benign,0,target_only,tcal,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case109,BREAST,BREAST/BRE_case109,malignant,1,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case110,BREAST,BREAST/BRE_case110,benign,0,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case111,BREAST,BREAST/BRE_case111,malignant,1,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case112,BREAST,BREAST/BRE_case112,malignant,1,target_only,tcal,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case113,BREAST,BREAST/BRE_case113,malignant,1,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case114,BREAST,BREAST/BRE_case114,malignant,1,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case115,BREAST,BREAST/BRE_case115,benign,0,target_only,tcal,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case116,BREAST,BREAST/BRE_case116,benign,0,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case117,BREAST,BREAST/BRE_case117,malignant,1,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case118,BREAST,BREAST/BRE_case118,benign,0,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case119,BREAST,BREAST/BRE_case119,benign,0,target_only,tcal,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case120,BREAST,BREAST/BRE_case120,benign,0,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case121,BREAST,BREAST/BRE_case121,malignant,1,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case122,BREAST,BREAST/BRE_case122,benign,0,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case123,BREAST,BREAST/BRE_case123,benign,0,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case124,BREAST,BREAST/BRE_case124,benign,0,target_only,tcal,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case125,BREAST,BREAST/BRE_case125,malignant,1,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case126,BREAST,BREAST/BRE_case126,benign,0,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case127,BREAST,BREAST/BRE_case127,malignant,1,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case128,BREAST,BREAST/BRE_case128,malignant,1,target_only,tcal,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case129,BREAST,BREAST/BRE_case129,benign,0,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case130,BREAST,BREAST/BRE_case130,malignant,1,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case131,BREAST,BREAST/BRE_case131,benign,0,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case132,BREAST,BREAST/BRE_case132,malignant,1,target_only,tcal,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case133,BREAST,BREAST/BRE_case133,malignant,1,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case134,BREAST,BREAST/BRE_case134,benign,0,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case135,BREAST,BREAST/BRE_case135,benign,0,target_only,tcal,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case136,BREAST,BREAST/BRE_case136,benign,0,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case137,BREAST,BREAST/BRE_case137,benign,0,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case138,BREAST,BREAST/BRE_case138,benign,0,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case139,BREAST,BREAST/BRE_case139,benign,0,target_only,tcal,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case140,BREAST,BREAST/BRE_case140,benign,0,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case141,BREAST,BREAST/BRE_case141,benign,0,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case142,BREAST,BREAST/BRE_case142,benign,0,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case143,BREAST,BREAST/BRE_case143,benign,0,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case144,BREAST,BREAST/BRE_case144,malignant,1,target_only,tcal,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case145,BREAST,BREAST/BRE_case145,malignant,1,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case146,BREAST,BREAST/BRE_case146,benign,0,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case147,BREAST,BREAST/BRE_case147,malignant,1,target_only,tcal,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case148,BREAST,BREAST/BRE_case148,malignant,1,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case149,BREAST,BREAST/BRE_case149,malignant,1,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case150,BREAST,BREAST/BRE_case150,malignant,1,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case151,BREAST,BREAST/BRE_case151,benign,0,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case152,BREAST,BREAST/BRE_case152,benign,0,target_only,tcal,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case153,BREAST,BREAST/BRE_case153,malignant,1,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case154,BREAST,BREAST/BRE_case154,malignant,1,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case155,BREAST,BREAST/BRE_case155,benign,0,target_only,tcal,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case156,BREAST,BREAST/BRE_case156,benign,0,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case157,BREAST,BREAST/BRE_case157,benign,0,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case158,BREAST,BREAST/BRE_case158,malignant,1,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case159,BREAST,BREAST/BRE_case159,benign,0,target_only,tcal,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case160,BREAST,BREAST/BRE_case160,malignant,1,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case161,BREAST,BREAST/BRE_case161,benign,0,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case162,BREAST,BREAST/BRE_case162,benign,0,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case163,BREAST,BREAST/BRE_case163,benign,0,target_only,tcal,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case164,BREAST,BREAST/BRE_case164,malignant,1,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case165,BREAST,BREAST/BRE_case165,benign,0,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case166,BREAST,BREAST/BRE_case166,benign,0,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case167,BREAST,BREAST/BRE_case167,benign,0,target_only,tcal,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case168,BREAST,BREAST/BRE_case168,benign,0,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case169,BREAST,BREAST/BRE_case169,benign,0,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case170,BREAST,BREAST/BRE_case170,malignant,1,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case171,BREAST,BREAST/BRE_case171,benign,0,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case172,BREAST,BREAST/BRE_case172,malignant,1,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case173,BREAST,BREAST/BRE_case173,malignant,1,target_only,tcal,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case174,BREAST,BREAST/BRE_case174,malignant,1,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case175,BREAST,BREAST/BRE_case175,benign,0,target_only,tcal,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case176,BREAST,BREAST/BRE_case176,malignant,1,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case177,BREAST,BREAST/BRE_case177,benign,0,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case178,BREAST,BREAST/BRE_case178,benign,0,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case179,BREAST,BREAST/BRE_case179,benign,0,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case180,BREAST,BREAST/BRE_case180,benign,0,target_only,tcal,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case181,BREAST,BREAST/BRE_case181,benign,0,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case182,BREAST,BREAST/BRE_case182,benign,0,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case183,BREAST,BREAST/BRE_case183,benign,0,target_only,tcal,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case184,BREAST,BREAST/BRE_case184,benign,0,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case185,BREAST,BREAST/BRE_case185,benign,0,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case186,BREAST,BREAST/BRE_case186,benign,0,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case187,BREAST,BREAST/BRE_case187,benign,0,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case188,BREAST,BREAST/BRE_case188,benign,0,target_only,tcal,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case189,BREAST,BREAST/BRE_case189,benign,0,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case190,BREAST,BREAST/BRE_case190,malignant,1,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case191,BREAST,BREAST/BRE_case191,benign,0,target_only,tcal,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case192,BREAST,BREAST/BRE_case192,benign,0,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case193,BREAST,BREAST/BRE_case193,benign,0,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case194,BREAST,BREAST/BRE_case194,benign,0,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case195,BREAST,BREAST/BRE_case195,malignant,1,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case196,BREAST,BREAST/BRE_case196,benign,0,target_only,tcal,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case197,BREAST,BREAST/BRE_case197,benign,0,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case198,BREAST,BREAST/BRE_case198,malignant,1,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case199,BREAST,BREAST/BRE_case199,malignant,1,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case200,BREAST,BREAST/BRE_case200,benign,0,target_only,tcal,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case201,BREAST,BREAST/BRE_case201,benign,0,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case202,BREAST,BREAST/BRE_case202,benign,0,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case203,BREAST,BREAST/BRE_case203,benign,0,target_only,tcal,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case204,BREAST,BREAST/BRE_case204,benign,0,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case205,BREAST,BREAST/BRE_case205,malignant,1,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case206,BREAST,BREAST/BRE_case206,malignant,1,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case207,BREAST,BREAST/BRE_case207,benign,0,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case208,BREAST,BREAST/BRE_case208,benign,0,target_only,tcal,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case210,BREAST,BREAST/BRE_case210,benign,0,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case211,BREAST,BREAST/BRE_case211,malignant,1,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case212,BREAST,BREAST/BRE_case212,malignant,1,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case214,BREAST,BREAST/BRE_case214,benign,0,target_only,tcal,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case215,BREAST,BREAST/BRE_case215,benign,0,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case216,BREAST,BREAST/BRE_case216,benign,0,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case217,BREAST,BREAST/BRE_case217,benign,0,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case218,BREAST,BREAST/BRE_case218,malignant,1,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case219,BREAST,BREAST/BRE_case219,malignant,1,target_only,tcal,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case220,BREAST,BREAST/BRE_case220,benign,0,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case221,BREAST,BREAST/BRE_case221,malignant,1,target_only,tcal,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case222,BREAST,BREAST/BRE_case222,benign,0,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case223,BREAST,BREAST/BRE_case223,benign,0,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case224,BREAST,BREAST/BRE_case224,benign,0,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case225,BREAST,BREAST/BRE_case225,malignant,1,target_only,tcal,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case226,BREAST,BREAST/BRE_case226,malignant,1,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case227,BREAST,BREAST/BRE_case227,malignant,1,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case228,BREAST,BREAST/BRE_case228,malignant,1,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case229,BREAST,BREAST/BRE_case229,benign,0,target_only,tcal,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case230,BREAST,BREAST/BRE_case230,malignant,1,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case231,BREAST,BREAST/BRE_case231,benign,0,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case232,BREAST,BREAST/BRE_case232,benign,0,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case233,BREAST,BREAST/BRE_case233,malignant,1,target_only,tcal,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case234,BREAST,BREAST/BRE_case234,malignant,1,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case235,BREAST,BREAST/BRE_case235,benign,0,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case236,BREAST,BREAST/BRE_case236,benign,0,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case237,BREAST,BREAST/BRE_case237,benign,0,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case238,BREAST,BREAST/BRE_case238,malignant,1,target_only,tcal,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case239,BREAST,BREAST/BRE_case239,malignant,1,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case240,BREAST,BREAST/BRE_case240,benign,0,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case241,BREAST,BREAST/BRE_case241,benign,0,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case242,BREAST,BREAST/BRE_case242,benign,0,target_only,tcal,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case243,BREAST,BREAST/BRE_case243,malignant,1,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case244,BREAST,BREAST/BRE_case244,malignant,1,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case245,BREAST,BREAST/BRE_case245,malignant,1,target_only,tcal,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case246,BREAST,BREAST/BRE_case246,benign,0,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case247,BREAST,BREAST/BRE_case247,malignant,1,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case248,BREAST,BREAST/BRE_case248,malignant,1,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case249,BREAST,BREAST/BRE_case249,malignant,1,target_only,tcal,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case250,BREAST,BREAST/BRE_case250,malignant,1,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case251,BREAST,BREAST/BRE_case251,malignant,1,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case252,BREAST,BREAST/BRE_case252,benign,0,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case253,BREAST,BREAST/BRE_case253,benign,0,target_only,tcal,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case254,BREAST,BREAST/BRE_case254,malignant,1,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case255,BREAST,BREAST/BRE_case255,malignant,1,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
+BREAST/case256,BREAST,BREAST/BRE_case256,benign,0,target_only,teval,Hitachi ARIETTA 70; Esaote 6150; Samsung RS85; Philips Affiniti 70G / EPIQ 5G
